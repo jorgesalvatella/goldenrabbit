@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OG Image — Golden Rabbit</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Instrucciones — no se capturan */
+.instructions {
+  background: #1a1a2e;
+  color: #aaa;
+  padding: 20px 40px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  line-height: 1.8;
+  border-bottom: 2px solid #333;
+}
+.instructions strong { color: #F5C200; }
+
+/* ===== CARD 1200x630 ===== */
+.og-card {
+  width: 1200px;
+  height: 630px;
+  background: #0A0A0A;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Fondo sutil dorado */
+.og-card::before {
+  content: '';
+  position: absolute;
+  width: 900px; height: 900px;
+  background: radial-gradient(circle, rgba(245,194,0,0.06) 0%, transparent 65%);
+  top: 50%; left: 60%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/* Borde dorado superior */
+.og-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, transparent 0%, #C49A00 20%, #F5C200 50%, #C49A00 80%, transparent 100%);
+}
+
+/* Layout */
+.og-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 50px 60px 70px;
+  position: relative;
+  z-index: 2;
+}
+
+.og-right {
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 50px;
+  position: relative;
+  z-index: 2;
+  border-left: 1px solid rgba(245,194,0,0.1);
+}
+
+/* Tag */
+.og-tag {
+  font-size: 11px;
+  letter-spacing: 6px;
+  color: #F5C200;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.og-tag::before {
+  content: '';
+  width: 30px;
+  height: 1px;
+  background: #F5C200;
+}
+
+/* Titulo */
+.og-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 72px;
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: -1px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.og-title em {
+  color: #F5C200;
+  font-style: italic;
+}
+
+/* Subtitulo */
+.og-subtitle {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+}
+
+/* KPIs inline */
+.og-kpis {
+  display: flex;
+  gap: 40px;
+}
+.og-kpi-item {
+  text-align: left;
+}
+.og-kpi-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: #F5C200;
+  line-height: 1;
+}
+.og-kpi-label {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #888;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* Right side — Logo + CTA */
+.og-logo-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  color: #F5C200;
+  text-align: center;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.og-logo-sub {
+  font-size: 9px;
+  letter-spacing: 5px;
+  color: #888;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.og-badge {
+  background: #F5C200;
+  color: #0A0A0A;
+  padding: 14px 36px;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-weight: 700;
+  text-align: center;
+}
+
+.og-grupo {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #555;
+  text-transform: uppercase;
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* Linea decorativa diagonal */
+.og-deco {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent 0%, rgba(245,194,0,0.3) 30%, rgba(245,194,0,0.3) 70%, transparent 100%);
+}
+</style>
+</head>
+<body>
+
+<div class="instructions">
+  <strong>Instrucciones:</strong> Haz screenshot de la tarjeta de abajo a exactamente <strong>1200×630px</strong>.<br>
+  En Chrome: F12 → Ctrl+Shift+M (device mode) → escribe 1200×630 → haz screenshot del elemento <code>.og-card</code> (clic derecho → "Capture node screenshot").<br>
+  Guarda como <strong>og-image.png</strong> en la misma carpeta del proyecto.
+</div>
+
+<div class="og-card">
+
+  <div class="og-left">
+    <div class="og-tag">Oportunidad de inversión</div>
+    <div class="og-title">Golden<br><em>Rabbit</em></div>
+    <div class="og-subtitle">Motel Boutique · Cancún, Q. Roo</div>
+    <div class="og-kpis">
+      <div class="og-kpi-item">
+        <div class="og-kpi-num">23%</div>
+        <div class="og-kpi-label">ROI Anual Máx</div>
+      </div>
+      <div class="og-kpi-item">
+        <div class="og-kpi-num">$38.7M</div>
+        <div class="og-kpi-label">Valor Proyecto</div>
+      </div>
+      <div class="og-kpi-item">
+        <div class="og-kpi-num">34</div>
+        <div class="og-kpi-label">Habitaciones</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="og-right">
+    <div class="og-logo-text">Golden<br>Rabbit</div>
+    <div class="og-logo-sub">Motel Boutique</div>
+    <div class="og-badge">Invertir Ahora</div>
+    <div class="og-grupo">Grupo Kama</div>
+  </div>
+
+  <div class="og-deco"></div>
+</div>
+
+</body>
+</html>
